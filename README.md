@@ -11,7 +11,8 @@ voici comment un classeur à bout de souffle est devenu une vraie application.
 
 </div>
 
-> **Ceci est une présentation.** Le code source reste privé. Démonstration sur demande.
+<p align="center"><img src="captures/apercu.png" alt="Une page d'analyse de l'application" width="100%"></p>
+<p align="center"><sub>Une page d'analyse, identité du dossier retirée. Le code source reste privé : démonstration sur demande.</sub></p>
 
 ---
 
@@ -82,6 +83,30 @@ Le moteur reproduit les 160 réactions d'un cas publié dans l'ouvrage de réfé
 - 🖨️ **Trois documents prêts à imprimer.** Une synthèse courte, un compte rendu détaillé avec ses points de vigilance, et le dossier intégral.
 - 📚 **Des lectures sourcées.** Chaque interprétation est attribuée à son auteur, avec la référence et la page.
 - 💾 **Des sauvegardes sans y penser.** Une copie automatique à chaque ouverture, plus la sauvegarde sur clé et la restauration.
+
+## À l'écran
+
+<table>
+<tr>
+<td width="46%" valign="top">
+<img src="captures/graphique.png" alt="Un graphique de synthèse" width="100%">
+</td>
+<td width="54%" valign="top">
+
+**Sept lectures d'une même session, une page chacune.**
+
+Résultats, index et configurations, clivages et positions, notations de synthèse, courbes, réactions vectorielles, lecture guidée.
+
+- **Tout est calculé à la saisie.** Aucun bouton « recalculer », aucune macro à relancer.
+- **Chaque tableau annonce sa source.** L'auteur de la méthode est cité sous le titre.
+- **Les quatre familles gardent leur couleur** d'un écran à l'autre, tableaux et graphiques compris.
+- **Quatre impressions en un clic** : la page, la synthèse, le compte rendu, le dossier intégral.
+
+Une interface sobre, pensée pour être lue longtemps : fond clair, typographie posée, aucun élément superflu.
+
+</td>
+</tr>
+</table>
 
 ## L'outil reste à sa place
 
