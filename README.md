@@ -2,9 +2,12 @@
 
 # 🧠 Du classeur Excel à l'application de bureau
 
-### 32 572 formules et 5 470 lignes de macros, remplacées par un double-clic.
+## Votre classeur Excel tient l'activité à bout de bras. Jusqu'au jour où il lâche.
 
-Cotation du test de Szondi · Application Windows autonome · Réalisé par **ACT-IA**
+32 572 formules, 5 470 lignes de macros, 154 formules cassées :<br>
+voici comment un classeur à bout de souffle est devenu une vraie application.
+
+**Cotation du test de Szondi** · Application Windows autonome · Version 0.5 · Conçue par **ACT-IA**
 
 </div>
 
@@ -12,31 +15,94 @@ Cotation du test de Szondi · Application Windows autonome · Réalisé par **AC
 
 ---
 
-## Le problème
+## Le constat
 
-Beaucoup de métiers reposent sur un classeur Excel devenu indispensable, que plus personne n'ose toucher. Celui-ci servait à coter un test projectif utilisé en psychologie clinique, le test de Szondi. Son état des lieux :
+Dans beaucoup de métiers, un classeur Excel est devenu indispensable sans que personne ne l'ait décidé. Il a grossi pendant des années. Plus personne n'ose y toucher, et tout le monde espère qu'il tiendra.
+
+Celui-ci servait à coter un test projectif utilisé en psychologie clinique, le test de Szondi. Son état des lieux parle de lui-même.
 
 | Constat | Mesure |
 |---|---|
-| Formules | 32 572 |
-| Lignes de macros | 5 470 |
-| Formules cassées | 154 |
-| Dossiers conservés | un seul : chaque nouvelle passation écrasait la précédente |
-| Contrôle de saisie | aucun |
+| Formules | **32 572** |
+| Lignes de macros | **5 470** |
+| Formules cassées | **154** |
+| Dossiers conservés | **un seul** : chaque nouvelle passation écrasait la précédente |
+| Contrôle de saisie | **aucun** |
 
-Le format était arrivé au bout de ce qu'il permet.
+## La promesse
 
-## La solution
+**Une application de bureau qui reprend toute la logique du classeur, corrige ses anomalies et ajoute ce qui lui manquait.**
 
-Une application de bureau qui reprend toute la logique du classeur, corrige ses anomalies et ajoute ce qui lui manquait.
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🖱️ Un double-clic
+
+Aucune dépendance, aucune configuration, aucun service informatique.<br>**Installée sans aide.**
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🔒 Rien ne sort du poste
+
+Ni serveur, ni cloud, ni compte en ligne.<br>**Les données restent chez le praticien.**
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### ✅ Un calcul prouvé
+
+Le moteur reproduit les 160 réactions d'un cas publié dans l'ouvrage de référence.<br>**Plus de 360 tests le surveillent.**
+
+</td>
+</tr>
+</table>
+
+## Comment un classeur devient une application
+
+| | Étape | Ce qui se passe |
+|:---:|---|---|
+| 1 | **L'inventaire** | Toutes les formules et les macros sont recensées. Les 154 formules cassées sont localisées et expliquées. Celles du périmètre retenu sont reconstituées ou tranchées une à une. |
+| 2 | **La règle en clair** | Environ 400 règles sont réécrites en français, dans une spécification que le praticien peut lire. C'est elle qui fait foi, pas le code. |
+| 3 | **Le moteur** | Un calcul indépendant de l'interface : les mêmes données donnent toujours le même résultat. |
+| 4 | **La preuve** | Le moteur est confronté au classeur, puis à des cas publiés dans la littérature. Chaque écart est tranché et consigné. |
+| 5 | **L'application** | Saisie contrôlée, dossiers, courbes, documents imprimables, sauvegardes. |
+| 6 | **Le dialogue** | À chaque version, une note présente les nouveautés et pose les questions ouvertes. Les réponses du praticien tranchent. |
+
+> *« Le classeur est une référence de test, pas une autorité. »*<br>
+> Règle de méthode du projet : quand le moteur et le classeur divergent, on cherche d'abord lequel des deux a tort.
+
+## Ce que fait l'application
 
 - ⌨️ **Une saisie qui ne laisse rien passer.** Les dix passations sont vérifiées au fil de la frappe.
 - ⚡ **Des résultats immédiats.** Profils et analyses se recalculent en direct.
 - 🗂️ **De vrais dossiers.** Chaque personne suivie garde l'historique de ses sessions, comparables dans le temps.
 - 📈 **Les courbes du classeur, commentées.** Le praticien retrouve ses repères, intitulés d'origine compris.
-- 🖨️ **Des documents prêts à imprimer.** Une synthèse courte, un compte rendu détaillé avec ses points de vigilance, et le dossier intégral.
+- 🖨️ **Trois documents prêts à imprimer.** Une synthèse courte, un compte rendu détaillé avec ses points de vigilance, et le dossier intégral.
 - 📚 **Des lectures sourcées.** Chaque interprétation est attribuée à son auteur, avec la référence et la page.
-- 💾 **Sauvegarde et restauration**, plus une copie automatique à chaque ouverture.
+- 💾 **Des sauvegardes sans y penser.** Une copie automatique à chaque ouverture, plus la sauvegarde sur clé et la restauration.
+
+## L'outil reste à sa place
+
+> *Un logiciel qui calcule n'est pas un logiciel qui diagnostique.*
+
+Dans un domaine clinique, la tentation serait de faire parler la machine. Le choix inverse a été fait, et il est inscrit dans l'écran lui-même.
+
+- **L'application signale des configurations.** L'interprétation appartient au praticien.
+- **Chaque signe est cité avec sa source et sa page**, puis confronté au protocole saisi.
+- **Aucun total « pour ou contre ».** L'écran ne fabrique pas de verdict.
+
+## Avant, après
+
+| | Le classeur Excel | L'application |
+|---|---|---|
+| **Les dossiers** | Un seul, écrasé à chaque passation | Tous conservés, comparables dans le temps |
+| **La saisie** | Aucun contrôle | Vérifiée au fil de la frappe |
+| **La fiabilité** | 154 formules cassées | Plus de 360 tests, cas publiés reproduits |
+| **L'évolution** | Plus personne n'ose y toucher | Chaque règle est écrite, testée, modifiable |
+| **La restitution** | Du copier-coller | Trois documents imprimables |
+| **La sauvegarde** | À la main, quand on y pense | Automatique à chaque ouverture |
 
 ## Comment ça marche
 
@@ -47,18 +113,9 @@ flowchart LR
     C --> D["Dossier suivi dans le temps"]
     C --> E["Documents imprimables"]
     D --> F["Base locale, sur le poste"]
+    G["Spécification en français"] -.-> B
+    H["Cas de référence publiés"] -.-> B
 ```
-
-## Ce qui fait la différence
-
-| | |
-|---|---|
-| **Installation en un double-clic** | Aucune dépendance, aucune configuration, aucun prérequis technique. |
-| **Rien ne sort du poste** | Les données sont stockées localement. Pas de serveur, pas de cloud, pas de compte. |
-| **Un moteur vérifiable** | Les mêmes données produisent toujours le même résultat, ce qui permet de détecter la moindre régression. |
-| **La règle métier écrite en français** | Une spécification lisible par le praticien fait foi, pas le code. |
-| **Les anomalies tracées** | Chaque formule cassée du classeur est consignée, avec le traitement retenu. |
-| **L'outil reste à sa place** | Il signale des configurations. L'interprétation appartient au praticien. |
 
 ## Sous le capot
 
@@ -68,20 +125,21 @@ flowchart LR
 | Interface | React, TypeScript |
 | Moteur de calcul | TypeScript pur, sans dépendance, sans effet de bord |
 | Données | SQLite, en local |
+| Qualité | Plus de 360 tests automatisés, journal des anomalies, cas de référence |
 
 ## État du projet
 
-Version 0.5.0. Moteur complet, dossiers, courbes, documents imprimables et bibliographie livrés. Dernière étape avant diffusion : la validation de l'installeur sur un poste vierge.
+Version 0.5, en cours de validation avec le praticien. Moteur complet, dossiers, courbes, documents imprimables et bibliographie livrés. Dernière étape avant diffusion : la validation de l'installeur sur un poste vierge.
 
 ## Votre classeur est le prochain ?
 
-La méthode se transpose à tout classeur devenu critique : inventaire des formules, règle métier réécrite en clair, moteur testé contre l'existant, puis une application que l'on installe sans service informatique.
+La méthode se transpose à tout classeur devenu critique : devis, planning, calcul de prix, suivi qualité. Inventaire des formules, règle métier réécrite en clair, moteur testé contre l'existant, puis une application que l'on installe sans service informatique.
 
 ---
 
 <div align="center">
 
-### Un besoin proche dans votre entreprise ?
+### Un classeur Excel vous inquiète ?
 
 **Parlons-en : le premier échange ne coûte qu'un café.**
 
